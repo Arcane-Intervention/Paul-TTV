@@ -1,0 +1,5 @@
+# DAVE (E2EE) voice receive is not in the PyPI release yet, so we pin the fork commit.
+discord.py[voice]>=2.7,<2.8
+davey>=0.1.0,<0.2.0
+discord-ext-voice-recv @ git+https://github.com/fenruko/discord-ext-voice-recv@552730242b07723a4a239a6b786ee230c0e9c4c0
+httpx>=0.28
